@@ -21,9 +21,9 @@ interface Project {
 const projects: Project[] = [
   {
     id: 1,
-    title: 'Platform Digitalisasi Desa',
+    title: 'Website Pemasaran Perumahan',
     category: 'Full-Stack Web',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
+    image: '/images/greenpalm.png',
     initialRotation: -10,
     initialX: -40,
     initialY: 10,
@@ -33,9 +33,9 @@ const projects: Project[] = [
   },
   {
     id: 2,
-    title: 'Jatim Innovator Tourism Portal',
+    title: 'Game Interaktif Edukasi',
     category: 'SIJA / Network & Cloud',
-    image: 'https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=800&q=80',
+    image: '/images/game.png',
     initialRotation: -5,
     initialX: -20,
     initialY: -10,
@@ -69,9 +69,9 @@ const projects: Project[] = [
   },
   {
     id: 5,
-    title: 'Branding & Odor Solution',
+    title: 'Meal Explorer App',
     category: 'Design & Visual Identity',
-    image: 'https://images.unsplash.com/photo-1542744094-3a31216994c6?auto=format&fit=crop&w=800&q=80',
+    image: '/images/mealexplorer.png',
     initialRotation: 12,
     initialX: 40,
     initialY: 20,
