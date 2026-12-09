@@ -21,7 +21,6 @@ import {
   Medal,
   Lightbulb,
 } from 'lucide-react';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
 
 export type DashboardSection =
   | 'home'
@@ -62,7 +61,7 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: '4 tech stack',
     sizeOrMeta: '2025',
     subtitle: 'Full-Stack Web',
-    image: '/images/greenpalm.png',
+    image: '/images/projects/greenpalm.png',
     description:
       'Platform pemasaran perumahan modern dengan fitur pencarian interaktif, detail kavling, dan sistem manajemen backend untuk developer properti.',
     properties: [
@@ -81,7 +80,7 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: '3D Blocky UI',
     sizeOrMeta: '2025',
     subtitle: 'SIJA / Network & Cloud',
-    image: '/images/game.png',
+    image: '/images/projects/game.png',
     description:
       'Game edukasi interaktif bertema lingkungan yang dirancang untuk memperkenalkan kesadaran ekologis kepada pelajar.',
     properties: [
@@ -99,7 +98,7 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: 'Unified Flow',
     sizeOrMeta: '2025',
     subtitle: 'Frontend & UI Design',
-    image: '/images/saturusan.png',
+    image: '/images/projects/saturusan.png',
     description:
       'Platform manajemen administrasi dan event terpadu yang berfokus pada kemudahan navigasi antarmuka dan efisiensi alur kerja.',
     properties: [
@@ -118,8 +117,6 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: 'Monitoring UI',
     sizeOrMeta: '2025',
     subtitle: 'Web Application',
-    image:
-      'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
     description:
       'Sistem monitoring dan informasi sumber daya energi terbarukan berbasis web untuk pengelolaan fasilitas ramah lingkungan.',
     properties: [
@@ -137,7 +134,7 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: 'Recipe & API',
     sizeOrMeta: '2025',
     subtitle: 'Design & Visual Identity',
-    image: '/images/mealexplorer.png',
+    image: '/images/projects/mealexplorer.png',
     description:
       'Aplikasi penjelajah kuliner dan resep makanan dengan palet warna hangat serta pengalaman pengguna yang responsif.',
     properties: [
@@ -155,8 +152,6 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: 'ESP32 + Sensors',
     sizeOrMeta: '2025',
     subtitle: 'Zona Selamat Sekolah',
-    image:
-      'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80',
     description:
       'Prototipe sistem IoT zona selamat sekolah menggunakan ESP32 serta sensor ultrasonik, PIR, dan LDR.',
     properties: [
@@ -237,21 +232,21 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     section: 'competitions',
     folderLabel: 'JABFC Series',
     title: 'JABFC — Pembangunan Jaya',
-    countText: '2024 & 2025 • Tingkat Kabupaten',
-    sizeOrMeta: '2024–2025',
+    countText: '2024–2026 • Tingkat Kabupaten',
+    sizeOrMeta: '2024–2026',
     subtitle: 'Ajang Kompetisi Tahunan',
-    roleOrResult: 'Berpartisipasi 2 Periode (2024 & 2025)',
+    roleOrResult: 'Berpartisipasi 3 Periode (2024–2026)',
     topicOrSolution:
-      'Mengembangkan konsep dan presentasi kompetisi secara berkelanjutan dari tahun 2024 ke 2025.',
-    linkedCertificateId: 'cert-jabfc-2025',
+      'Mengembangkan konsep dan presentasi kompetisi secara berkelanjutan dari tahun 2024 ke 2026.',
+    linkedCertificateId: 'cert-jabfc-2026',
     description:
-      'Mengikuti ajang JABFC bersama Pembangunan Jaya selama dua tahun berturut-turut untuk menguji konsistensi ide dan eksekusi.',
+      'Mengikuti ajang JABFC bersama Pembangunan Jaya selama tiga tahun berturut-turut untuk menguji konsistensi ide dan eksekusi.',
     properties: [
       { label: 'Penyelenggara', value: 'Pembangunan Jaya' },
       { label: 'Tingkat', value: 'Kabupaten' },
-      { label: 'Periode', value: '2024 & 2025' },
+      { label: 'Periode', value: '2024, 2025 & 2026' },
     ],
-    tags: ['JABFC', '2024', '2025'],
+    tags: ['JABFC', '2024', '2025', '2026'],
   },
 
   // --- CERTIFICATES (Khusus arsip sertifikat & dokumen penghargaan) ---
@@ -263,7 +258,7 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: 'Telkom Indonesia',
     sizeOrMeta: '2025',
     subtitle: 'Dokumen Sertifikat Kompetisi',
-    image: '/images/bccfinalis.jpg',
+    image: '/images/certificates/bccfinalis.jpg',
     description:
       'Sertifikat resmi Finalis BCC Competition yang diselenggarakan bersama Vokasi UGM dan Telkom Indonesia.',
     properties: [
@@ -282,7 +277,7 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: 'SEFEST',
     sizeOrMeta: '2026',
     subtitle: 'Dokumen Sertifikat Kejuaraan',
-    image: '/images/essay_runnerup.png',
+    image: '/images/certificates/essay_runnerup.png',
     description:
       'Sertifikat penghargaan Juara 2 Essay Competition pada YoutChamp PEM AKAMIGAS (SEFEST).',
     properties: [
@@ -300,7 +295,7 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: 'Kompetisi Regional',
     sizeOrMeta: '2026',
     subtitle: 'Dokumen Sertifikat Penghargaan',
-    image: '/images/best_essay.png',
+    image: '/images/certificates/best_essay.png',
     description:
       'Sertifikat penghargaan Best Essay pada kompetisi regional YoutChamp PEM AKAMIGAS.',
     properties: [
@@ -319,7 +314,7 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: 'Tingkat Kabupaten',
     sizeOrMeta: '2025',
     subtitle: 'Dokumen Sertifikat',
-    image: '/images/jabfc2025.jpg',
+    image: '/images/certificates/jabfc2025.jpg',
     description:
       'Sertifikat partisipasi/prestasi JABFC 2025 bersama Pembangunan Jaya tingkat kabupaten.',
     properties: [
@@ -337,7 +332,7 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: 'Diknas',
     sizeOrMeta: '2024',
     subtitle: 'Dokumen Sertifikat',
-    image: '/images/jabfc2024.png',
+    image: '/images/certificates/jabfc2024.png',
     description:
       'Sertifikat JABFC 2024 bersama Pembangunan Jaya dan Diknas.',
     properties: [
@@ -355,7 +350,7 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
     countText: 'Olimpiade Sains & Teknologi',
     sizeOrMeta: '2025',
     subtitle: 'Dokumen Sertifikat',
-    image: '/images/impact.jpg',
+    image: '/images/certificates/impact.jpg',
     description:
       'Sertifikat kompetisi bidang Sains & Teknologi pada ajang Impact Competition.',
     properties: [
@@ -364,6 +359,60 @@ const ARCHIVE_DATA: ArchiveEntry[] = [
       { label: 'Tahun', value: '2025' },
     ],
     tags: ['Certificate', 'Sci-Tech'],
+  },
+  {
+    id: 'cert-jabfc-2026',
+    section: 'certificates',
+    folderLabel: 'JABFC 2026',
+    title: 'Sertifikat JABFC Jogarua 2026',
+    countText: 'Senior High School Category',
+    sizeOrMeta: '2026',
+    subtitle: 'Jaya Artomic Basketball Competition',
+    image: '/images/certificates/Jabfc.jpg',
+    description:
+      'Sertifikat partisipasi Jaya Artomic Basketball Competition "Jogarua" yang diselenggarakan di Pembangunan Jaya Sidoarjo High School.',
+    properties: [
+      { label: 'Penyelenggara', value: 'Pembangunan Jaya Sidoarjo' },
+      { label: 'Kategori', value: 'Senior High School' },
+      { label: 'Tahun', value: '2026' },
+    ],
+    tags: ['Certificate', 'JABFC', 'Jogarua'],
+  },
+  {
+    id: 'cert-mia-2026',
+    section: 'certificates',
+    folderLabel: 'Multimedia in Action',
+    title: 'Sertifikat Multimedia in Action 2026',
+    countText: 'UI/UX in Action Track',
+    sizeOrMeta: '2026',
+    subtitle: 'From Visionaries to Architects of Change',
+    image: '/images/certificates/Mia2026.jpg',
+    description:
+      'Sertifikat partisipasi pada Multimedia in Action 2026, UI/UX in Action Track, yang diselenggarakan KSM Multimedia UPN Veteran Jakarta.',
+    properties: [
+      { label: 'Penyelenggara', value: 'KSM Multimedia UPN Veteran Jakarta' },
+      { label: 'Track', value: 'UI/UX in Action' },
+      { label: 'Tahun', value: '2026' },
+    ],
+    tags: ['Certificate', 'Multimedia', 'UI/UX'],
+  },
+  {
+    id: 'cert-informatics-event-2026',
+    section: 'certificates',
+    folderLabel: 'Web Development',
+    title: 'Top 10 Web Development — Informatics Event 2.0',
+    countText: 'HM-TI FTI UNISSULA',
+    sizeOrMeta: '2026',
+    subtitle: 'Sertifikat Pencapaian',
+    image: '/images/certificates/Webdev_infinetera.jpeg',
+    description:
+      'Sertifikat pencapaian Top 10 kategori Web Development pada Informatics Event 2.0 yang diselenggarakan Himpunan Mahasiswa Teknik Informatika UNISSULA.',
+    properties: [
+      { label: 'Penyelenggara', value: 'HM-TI FTI UNISSULA' },
+      { label: 'Pencapaian', value: 'Top 10 Web Development' },
+      { label: 'Tahun', value: '2026' },
+    ],
+    tags: ['Certificate', 'Web Development', 'Top 10'],
   },
 
   // --- SKILLS ---
@@ -615,27 +664,7 @@ export default function PortfolioDashboard({
           </div>
 
           {/* Bawah Sidebar */}
-          <div className="mt-8 pt-4 border-t border-[#e6d7b5] flex items-center justify-between px-1">
-            <div className="flex items-center gap-2">
-              <a
-                href="https://github.com"
-                target="_blank"
-                rel="noreferrer"
-                className="p-2 rounded-lg bg-white border border-[#e6d7b5] text-slate-700 hover:text-[#f96015]"
-                aria-label="GitHub"
-              >
-                <FaGithub className="h-3.5 w-3.5" />
-              </a>
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noreferrer"
-                className="p-2 rounded-lg bg-white border border-[#e6d7b5] text-slate-700 hover:text-[#f96015]"
-                aria-label="LinkedIn"
-              >
-                <FaLinkedin className="h-3.5 w-3.5" />
-              </a>
-            </div>
+          <div className="mt-8 pt-4 border-t border-[#e6d7b5] flex items-center justify-end px-1">
             <span className="text-[11px] font-mono font-bold text-slate-500">
               {visibleItems.length} shown
             </span>
@@ -760,7 +789,11 @@ export default function PortfolioDashboard({
                         <img
                           src={item.image}
                           alt={item.title}
-                          className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          className={`h-full w-full transition-transform duration-500 ${
+                            item.section === 'certificates'
+                              ? 'object-contain'
+                              : 'object-cover group-hover:scale-105'
+                          }`}
                         />
                       </div>
                     )}
@@ -874,7 +907,11 @@ export default function PortfolioDashboard({
                   <img
                     src={selectedItem.image}
                     alt={selectedItem.title}
-                    className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className={`h-full w-full transition-transform duration-500 ${
+                      selectedItem.section === 'certificates'
+                        ? 'object-contain'
+                        : 'object-cover group-hover:scale-105'
+                    }`}
                   />
                   <div className="absolute bottom-2 right-2 rounded-lg bg-slate-950/75 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-xs">
                     Klik untuk zoom

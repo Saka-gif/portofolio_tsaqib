@@ -13,13 +13,21 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Portofolio Saya | Full Stack Developer & UI/UX Specialist",
-  description: "Website portofolio profesional dibuat menggunakan Next.js, TypeScript, dan Tailwind CSS. Menampilkan project terbaik, keahlian, dan informasi kontak.",
-  keywords: ["Portofolio", "Next.js", "React", "TypeScript", "Tailwind CSS", "Developer", "Web Developer Indonesia", "Vercel"],
-  authors: [{ name: "Developer Portfolio" }],
+  title: "Mohammad Tsaqib | Web Developer & IoT",
+  description:
+    "Portofolio Mohammad Tsaqib: proyek web, eksplorasi IoT, kompetisi, dan sertifikat.",
+  keywords: [
+    "Mohammad Tsaqib",
+    "Portofolio",
+    "Web Developer",
+    "IoT",
+    "Next.js",
+    "React",
+  ],
+  authors: [{ name: "Mohammad Tsaqib" }],
   openGraph: {
-    title: "Portofolio Saya | Full Stack Developer",
-    description: "Website portofolio interaktif dan modern dengan Next.js & Vercel deployment.",
+    title: "Mohammad Tsaqib | Web Developer & IoT",
+    description: "Proyek web, eksplorasi IoT, kompetisi, dan sertifikat.",
     type: "website",
   },
 };
