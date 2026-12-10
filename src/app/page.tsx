@@ -47,13 +47,14 @@ export default function Page() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.3 }}
-      className="flex min-h-screen flex-col bg-[#f6f1e7] font-sans text-slate-900 selection:bg-[#ffc926] selection:text-slate-950"
+      className="flex min-h-screen flex-col bg-[#faf8f4] font-sans text-slate-900 selection:bg-[#f7b58d] selection:text-slate-950"
       style={{
         backgroundImage:
-          'repeating-linear-gradient(to bottom, rgba(15,23,42,0.025) 0px, rgba(15,23,42,0.025) 1px, transparent 1px, transparent 36px)',
+          'radial-gradient(ellipse at 50% 38%, rgba(249, 115, 22, 0.10), transparent 38%), radial-gradient(rgba(15, 23, 42, 0.035) 0.7px, transparent 0.7px)',
+        backgroundSize: 'auto, 18px 18px',
       }}
     >
-      <header className="sticky top-0 z-30 border-b border-[#e6ddcd] bg-[#f6f1e7]/90 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-slate-900/[0.06] bg-[#faf8f4]/85 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 sm:px-8">
           <button
             type="button"
@@ -61,7 +62,7 @@ export default function Page() {
             className="flex items-center gap-2 text-sm font-black tracking-tight text-slate-900"
             aria-label="Kembali ke beranda"
           >
-            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#f96015] text-xs text-white">
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#e9783f] text-xs text-white">
               MT
             </span>
             <span className="hidden sm:inline">Mohammad Tsaqib</span>
@@ -73,7 +74,7 @@ export default function Page() {
                 key={link.section}
                 type="button"
                 onClick={() => openDashboard(link.section)}
-                className="transition-colors hover:text-[#e95412]"
+                className="transition-colors hover:text-[#d96835]"
               >
                 {link.label}
               </button>
@@ -84,7 +85,7 @@ export default function Page() {
             <button
               type="button"
               onClick={() => openDashboard('home')}
-              className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-4 py-2.5 text-xs font-bold text-white transition-colors hover:bg-[#e95412] sm:text-sm"
+              className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-4 py-2.5 text-xs font-bold text-white transition-colors hover:bg-[#d96835] sm:text-sm"
             >
               <span>Dashboard</span>
               <ArrowRight className="h-4 w-4" />
@@ -102,14 +103,14 @@ export default function Page() {
         </div>
 
         {mobileMenuOpen && (
-          <nav className="border-t border-[#e6ddcd] bg-[#f6f1e7] px-5 py-3 md:hidden">
+          <nav className="border-t border-slate-900/[0.06] bg-[#faf8f4] px-5 py-3 md:hidden">
             <div className="mx-auto flex max-w-6xl flex-col">
               {DASHBOARD_LINKS.map((link) => (
                 <button
                   key={link.section}
                   type="button"
                   onClick={() => openDashboard(link.section)}
-                  className="rounded-lg px-3 py-3 text-left text-sm font-medium text-slate-700 transition-colors hover:bg-white hover:text-[#e95412]"
+                  className="rounded-lg px-3 py-3 text-left text-sm font-medium text-slate-700 transition-colors hover:bg-white hover:text-[#d96835]"
                 >
                   {link.label}
                 </button>
@@ -119,82 +120,71 @@ export default function Page() {
         )}
       </header>
 
-      <main className="mx-auto grid w-full max-w-6xl flex-1 items-center gap-12 px-6 py-12 sm:px-10 sm:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
+      <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col items-center justify-center gap-8 overflow-hidden px-6 py-10 sm:gap-10 sm:px-10 sm:py-12">
         <motion.section
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.45 }}
-          className="max-w-xl"
+          className="relative z-10 max-w-3xl text-center"
           aria-labelledby="hero-title"
         >
-          <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500 sm:text-sm">
-            <span className="h-2 w-2 rounded-full bg-[#f96015]" />
-            Mohammad Tsaqib <span className="text-slate-300">/</span> Indonesia
+          <p className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/70 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500 shadow-sm shadow-slate-900/[0.03] sm:text-xs">
+            <span className="h-2 w-2 rounded-full bg-[#e9783f]" />
+            Web development <span className="text-slate-300">·</span> Frontend
           </p>
           <h1
             id="hero-title"
-            className="mt-6 text-4xl font-semibold leading-[1.08] tracking-[-0.045em] text-slate-950 sm:text-6xl"
+            className="mx-auto mt-5 max-w-3xl text-[2.65rem] font-semibold leading-[1.04] tracking-[-0.055em] text-slate-950 sm:mt-6 sm:text-6xl lg:text-7xl"
           >
-            Web &amp; IoT,
-            <br />
-            <span className="font-serif font-normal italic text-[#e95412]">
-              dibuat lebih sederhana.
-            </span>
+            Merangkai ide jadi{' '}
+            <span className="font-serif font-normal italic text-[#d96835]">pengalaman web.</span>
           </h1>
-          <p className="mt-6 max-w-md text-base leading-7 text-slate-600 sm:text-lg">
-            Saya merancang dan membangun pengalaman digital yang terasa jelas, berguna, dan dekat
-            dengan kebutuhan nyata.
+          <p className="mx-auto mt-5 max-w-xl text-sm leading-6 text-slate-600 sm:mt-6 sm:text-base sm:leading-7">
+            Saya suka mencari inspirasi dan mengolahnya menjadi tampilan frontend yang ekspresif.
           </p>
-          <div className="mt-8 flex flex-wrap items-center gap-4">
+          <div className="mt-6 flex justify-center sm:mt-7">
             <button
               type="button"
               onClick={() => openDashboard('projects')}
-              className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#e95412]"
+              className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#d96835]"
             >
               Lihat karya
               <ArrowDownRight className="h-4 w-4" />
-            </button>
-            <button
-              type="button"
-              onClick={() => openDashboard('home')}
-              className="inline-flex items-center gap-2 px-2 py-3 text-sm font-semibold text-slate-600 transition-colors hover:text-slate-950"
-            >
-              Jelajahi arsip
-              <ArrowRight className="h-4 w-4" />
             </button>
           </div>
         </motion.section>
 
         <motion.div
-          initial={{ opacity: 0, y: 18, rotate: 1.5 }}
-          animate={{ opacity: 1, y: 0, rotate: 0 }}
+          initial={{ opacity: 0, y: 18, scale: 0.98 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ duration: 0.55, delay: 0.08 }}
-          className="mx-auto w-full max-w-[390px]"
+          className="relative mx-auto w-full max-w-[320px] sm:max-w-[360px]"
         >
-          <div className="relative p-3 sm:p-4">
-            <div
-              aria-hidden="true"
-              className="absolute inset-5 rotate-3 rounded-[2rem] border-2 border-[#f96015]/70"
-            />
-            <div className="relative overflow-hidden rounded-[1.7rem] border-[6px] border-white bg-[#e8ddc8] shadow-[0_24px_70px_-35px_rgba(15,23,42,0.5)]">
+          <div className="absolute -inset-x-5 bottom-3 top-8 rounded-[48%] bg-gradient-to-br from-[#f7cfad]/80 via-[#f5e8d9]/70 to-[#e9d8c6]/70 blur-2xl" />
+          <div className="relative p-2">
+            <div className="relative overflow-hidden rounded-[10rem_10rem_2rem_2rem] border-[5px] border-white/90 bg-[#eee1d4] shadow-[0_28px_70px_-38px_rgba(93,56,28,0.42)]">
               <Image
                 src="/images/fotoprofile.png"
                 alt="Mohammad Tsaqib"
                 width={960}
                 height={1280}
-                sizes="(max-width: 1023px) 80vw, 390px"
-                className="aspect-[4/5] w-full object-cover object-center"
+                sizes="(max-width: 639px) 80vw, 360px"
+                className="aspect-[5/4] w-full object-cover object-[center_38%] sm:aspect-[4/3]"
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/75 via-slate-950/25 to-transparent px-5 pb-5 pt-16 text-white">
-                <p className="text-xs font-medium tracking-wide text-white/75">WEB DEVELOPER · IoT</p>
-                <p className="mt-1 text-lg font-semibold tracking-tight">Mohammad Tsaqib</p>
-              </div>
+            </div>
+            <div className="absolute -bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full border border-white/80 bg-white/80 px-4 py-2.5 shadow-lg shadow-slate-900/[0.08] backdrop-blur-md">
+              <span className="h-2 w-2 rounded-full bg-[#e9783f]" />
+              <span className="text-xs font-medium text-slate-700">Mohammad Tsaqib</span>
+              <span className="h-1 w-1 rounded-full bg-slate-300" />
+              <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-slate-500">
+                Frontend
+              </span>
             </div>
           </div>
         </motion.div>
       </main>
 
-      <footer className="border-t border-[#e6ddcd] px-6 py-4 text-center text-xs text-slate-500">
+      <footer className="border-t border-slate-900/[0.06] px-6 py-4 text-center text-xs text-slate-500">
         © {new Date().getFullYear()} Mohammad Tsaqib
       </footer>
     </motion.div>
