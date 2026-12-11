@@ -50,24 +50,14 @@ export default function Page() {
       className="flex min-h-screen flex-col bg-[#faf8f4] font-sans text-slate-900 selection:bg-[#f7b58d] selection:text-slate-950"
       style={{
         backgroundImage:
-          'radial-gradient(ellipse at 50% 38%, rgba(249, 115, 22, 0.10), transparent 38%), radial-gradient(rgba(15, 23, 42, 0.035) 0.7px, transparent 0.7px)',
-        backgroundSize: 'auto, 18px 18px',
+          'radial-gradient(ellipse at 50% 38%, rgba(249, 115, 22, 0.08), transparent 42%), linear-gradient(to right, rgba(15, 23, 42, 0.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(15, 23, 42, 0.09) 1px, transparent 1px)',
+        backgroundSize:
+          'auto, clamp(90px, 16vw, 220px) 100%, 100% clamp(90px, 16vh, 160px)',
       }}
     >
-      <header className="sticky top-0 z-30 border-b border-slate-900/[0.06] bg-[#faf8f4]/85 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 sm:px-8">
-          <button
-            type="button"
-            onClick={() => setViewMode('profile')}
-            className="flex items-center gap-2 text-sm font-black tracking-tight text-slate-900"
-            aria-label="Kembali ke beranda"
-          >
-            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#e9783f] text-xs text-white">
-              MT
-            </span>
-            <span className="hidden sm:inline">Mohammad Tsaqib</span>
-          </button>
-
+      <header className="sticky top-0 z-30 border-b border-slate-900/[0.06] bg-[#faf8f4]/65 backdrop-blur-md">
+        <div className="mx-auto grid max-w-6xl grid-cols-[1fr_auto] items-center gap-4 px-5 py-3 sm:px-8 md:grid-cols-[1fr_auto_1fr]">
+          <span aria-hidden="true" />
           <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
             {DASHBOARD_LINKS.map((link) => (
               <button
@@ -81,7 +71,7 @@ export default function Page() {
             ))}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center justify-end gap-2">
             <button
               type="button"
               onClick={() => openDashboard('home')}
@@ -120,7 +110,7 @@ export default function Page() {
         )}
       </header>
 
-      <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col items-center justify-center gap-8 overflow-hidden px-6 py-10 sm:gap-10 sm:px-10 sm:py-12">
+      <main className="relative mx-auto flex w-full max-w-6xl flex-1 flex-col items-center justify-center gap-8 overflow-hidden px-6 py-10 sm:gap-10 sm:px-10 sm:py-12">
         <motion.section
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
@@ -134,10 +124,44 @@ export default function Page() {
           </p>
           <h1
             id="hero-title"
-            className="mx-auto mt-5 max-w-3xl text-[2.65rem] font-semibold leading-[1.04] tracking-[-0.055em] text-slate-950 sm:mt-6 sm:text-6xl lg:text-7xl"
+            className="group mx-auto mt-5 max-w-3xl cursor-default text-[2.65rem] font-semibold leading-[1.04] tracking-[-0.055em] text-slate-950 sm:mt-6 sm:text-6xl lg:text-7xl"
           >
-            Merangkai ide jadi{' '}
-            <span className="font-serif font-normal italic text-[#d96835]">pengalaman web.</span>
+            <span className="inline-block">
+              {'Merangkai ide jadi'.split('').map((character, index) => (
+                <motion.span
+                  key={`${character}-${index}`}
+                  className="inline-block"
+                  whileHover={
+                    character === ' '
+                      ? undefined
+                      : {
+                          y: -7,
+                          rotate: index % 3 === 0 ? -4 : index % 3 === 1 ? 3 : 0,
+                          color: '#d96835',
+                        }
+                  }
+                  transition={{ type: 'spring', stiffness: 420, damping: 18 }}
+                >
+                  {character === ' ' ? '\u00a0' : character}
+                </motion.span>
+              ))}
+            </span>{' '}
+            <span className="inline-block font-serif font-normal italic text-[#d96835]">
+              {'pengalaman web.'.split('').map((character, index) => (
+                <motion.span
+                  key={`${character}-${index}`}
+                  className="inline-block"
+                  whileHover={{
+                    y: -7,
+                    rotate: index % 3 === 0 ? 4 : index % 3 === 1 ? -3 : 0,
+                    color: '#1e293b',
+                  }}
+                  transition={{ type: 'spring', stiffness: 420, damping: 18 }}
+                >
+                  {character === ' ' ? '\u00a0' : character}
+                </motion.span>
+              ))}
+            </span>
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-sm leading-6 text-slate-600 sm:mt-6 sm:text-base sm:leading-7">
             Saya suka mencari inspirasi dan mengolahnya menjadi tampilan frontend yang ekspresif.
@@ -158,24 +182,30 @@ export default function Page() {
           initial={{ opacity: 0, y: 18, scale: 0.98 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ duration: 0.55, delay: 0.08 }}
-          className="relative mx-auto w-full max-w-[320px] sm:max-w-[360px]"
+          whileHover={{ y: -8, rotate: -1.5 }}
+          className="group relative z-10 mx-auto w-full max-w-[350px] sm:max-w-[410px]"
         >
-          <div className="absolute -inset-x-5 bottom-3 top-8 rounded-[48%] bg-gradient-to-br from-[#f7cfad]/80 via-[#f5e8d9]/70 to-[#e9d8c6]/70 blur-2xl" />
-          <div className="relative p-2">
-            <div className="relative overflow-hidden rounded-[10rem_10rem_2rem_2rem] border-[5px] border-white/90 bg-[#eee1d4] shadow-[0_28px_70px_-38px_rgba(93,56,28,0.42)]">
+          <div
+            aria-hidden="true"
+            className="absolute -left-6 top-10 h-[72%] w-[82%] rotate-[-7deg] rounded-[1.8rem] border border-[#d96835]/20 bg-[#efcdb3]"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute -right-5 bottom-1 h-24 w-24 rotate-12 rounded-[1.4rem] border border-slate-900/10 bg-[#e9783f]"
+          />
+          <div className="relative ml-auto w-[88%]">
+            <div className="relative overflow-hidden rounded-[1.5rem] border-[5px] border-white/95 bg-[#eee1d4] shadow-[0_28px_70px_-38px_rgba(93,56,28,0.42)]">
               <Image
                 src="/images/fotoprofile.png"
                 alt="Mohammad Tsaqib"
                 width={960}
                 height={1280}
-                sizes="(max-width: 639px) 80vw, 360px"
-                className="aspect-[5/4] w-full object-cover object-[center_38%] sm:aspect-[4/3]"
+                sizes="(max-width: 639px) 78vw, 410px"
+                className="aspect-[4/5] w-full object-cover object-[center_42%] transition-transform duration-700 ease-out group-hover:scale-[1.025]"
               />
             </div>
-            <div className="absolute -bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full border border-white/80 bg-white/80 px-4 py-2.5 shadow-lg shadow-slate-900/[0.08] backdrop-blur-md">
+            <div className="absolute -bottom-4 -left-10 flex items-center gap-3 whitespace-nowrap rounded-full border border-white/90 bg-white/90 px-4 py-2.5 shadow-lg shadow-slate-900/[0.08] backdrop-blur-md">
               <span className="h-2 w-2 rounded-full bg-[#e9783f]" />
-              <span className="text-xs font-medium text-slate-700">Mohammad Tsaqib</span>
-              <span className="h-1 w-1 rounded-full bg-slate-300" />
               <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-slate-500">
                 Frontend
               </span>
